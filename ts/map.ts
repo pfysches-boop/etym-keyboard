@@ -58,9 +58,9 @@ const encoding_map: Encoding[] = [
   
   new Encoding('6', short_value('6'), short_value('ᛔ')),
   new Encoding('b\\', short_value('6'), short_value('ᛔ')),
-  new Encoding('d\\', short_value('δ'), short_value('ᛞ')),
+  new Encoding('d\\', short_value('δ'), short_value('ᛞ̣')),
   new Encoding('G\\', short_value('ȝ'), short_value('ᛄ')),
-  new Encoding('g\\', short_value('ᵹ'), short_value('ᚸ')),
+  new Encoding('g\\', short_value('ᵹ'), short_value('ᚸ̣')),
   
   new Encoding('f', short_value('f'), short_value('ᚠ')),
   new Encoding('T', short_value('þ'), short_value('ᚦ')),
